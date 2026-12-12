@@ -1,0 +1,23 @@
+# Rust
+target/
+
+# Go
+puzzle_*_go/puzzle_*_go
+*.test
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# JavaScript
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+.env
